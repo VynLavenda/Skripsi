@@ -1,0 +1,9 @@
+Flask
+requests
+numpy
+pandas
+joblib
+tensorflow
+transformers
+torch
+sentencepiece
