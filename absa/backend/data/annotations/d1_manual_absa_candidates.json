@@ -1,0 +1,28 @@
+{
+  "dataset_id": "d1",
+  "source_file": "raw d1.csv",
+  "source_sha256": "8f127d13125f82b53b35d268165e6395568f76e727437844bea7de431dd78259",
+  "text_column": "reviewContent",
+  "sample_method": "Deterministic SHA-256 rank sampling, seed='sentimind-absa-v1', up to 5 selected reviews per detected aspect; co-occurring aspects are retained and can increase per-aspect candidate counts",
+  "aspect_extractor": "SENTIMIND rule-based extractor; candidate discovery only",
+  "prediction_method": "model_based:logistic_regression_xlmr on extracted aspect context",
+  "manual_annotation_required": true,
+  "gold_labels_populated_automatically": false,
+  "rule_detected_source_review_counts": {
+    "produk": 36222,
+    "harga": 9677,
+    "pengiriman": 25733,
+    "seller": 9686,
+    "kemasan": 11188
+  },
+  "candidate_prediction_counts": {
+    "produk": 15,
+    "harga": 5,
+    "pengiriman": 11,
+    "seller": 5,
+    "kemasan": 7
+  },
+  "aspects_without_rule_detected_candidates": [],
+  "candidate_csv": "data\\annotations\\d1_manual_absa_candidates.csv",
+  "created_at": "2026-10-28T01:35:17.071497+00:00"
+}

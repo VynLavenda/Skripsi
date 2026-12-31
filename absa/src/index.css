@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInUp 0.4s ease-out forwards;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Bar grow animation */
+@keyframes growBar {
+  from { width: 0; }
+}
+
+.grow-bar {
+  animation: growBar 0.8s ease-out forwards;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html.dark body,
+html.dark .bg-slate-50 {
+  background-color: #0f172a;
+}
+
+html.dark .bg-white,
+html.dark [class*="bg-slate-50"][class*="dark"],
+html.dark .bg-slate-50 {
+  background-color: #1e293b;
+}
+
+html.dark .bg-slate-100,
+html.dark .bg-slate-200 {
+  background-color: #334155;
+}
+
+html.dark .text-slate-800,
+html.dark .text-slate-700,
+html.dark .text-slate-600 {
+  color: #e2e8f0;
+}
+
+html.dark .text-slate-500,
+html.dark .text-slate-400 {
+  color: #94a3b8;
+}
+
+html.dark .border-slate-200,
+html.dark .border-slate-100 {
+  border-color: #334155;
+}
+
+html:not(.dark) body,
+html:not(.dark) #root,
+html:not(.dark) .bg-slate-50 {
+  background-color: #ffffff;
+}
+
+html:not(.dark) .bg-white {
+  background-color: #ffffff;
+}
+
+html:not(.dark) .bg-slate-100 {
+  background-color: #f1f5f9;
+}
+
+html:not(.dark) .border-slate-200,
+html:not(.dark) .border-slate-100,
+html:not(.dark) .border-slate-300 {
+  border-color: #e2e8f0;
+}
+
+html.dark .word-cloud-word {
+  border: 0;
+  border-radius: 0;
+  background: transparent !important;
+  color: #e2e8f0;
+  padding: 0.15rem 0.35rem;
+  box-shadow: none;
+  line-height: 1.15;
+}
+
+html.dark .word-cloud-words,
+html.dark .word-cloud-section {
+  background: #1e293b;
+  border-color: #334155;
+}

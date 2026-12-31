@@ -1,0 +1,39 @@
+{
+  "dataset_id": "d2",
+  "source_file": "raw d2.csv",
+  "processed_reviews_file": "D:\\SKRIPSI\\absa\\backend\\data\\processed\\d2\\review_results.csv",
+  "processed_aspects_file": "D:\\SKRIPSI\\absa\\backend\\data\\processed\\d2\\aspect_results.csv",
+  "sampling_method": "Deterministic SHA-256 ranking, stratified by rule-predicted aspect, with an additional no-predicted-aspect sample. Not a representative probability sample.",
+  "seed": "sentimind-absa-eval-v1",
+  "limit_per_predicted_aspect": 10,
+  "selected_review_count": 44,
+  "annotation_rows": 220,
+  "rows_per_review": 5,
+  "aspect_order": [
+    "produk",
+    "harga",
+    "pengiriman",
+    "seller",
+    "kemasan"
+  ],
+  "natural_aspect_prediction_rows": {
+    "produk": 23570,
+    "harga": 4556,
+    "pengiriman": 16498,
+    "seller": 15091,
+    "kemasan": 8449
+  },
+  "sample_predicted_aspect_review_counts": {
+    "produk": 22,
+    "harga": 10,
+    "pengiriman": 15,
+    "seller": 11,
+    "kemasan": 10
+  },
+  "model_id": "logistic_regression",
+  "gold_labels_generated": false,
+  "prediction_fields_are_not_gold": true,
+  "generated_at": "2026-10-28T01:53:53.647124+00:00",
+  "template_file": "d2_absa_eval_v2_template.csv",
+  "blind_annotation_file": "d2_absa_eval_v2_blind_annotation_sheet.csv"
+}

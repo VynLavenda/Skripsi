@@ -1,0 +1,882 @@
+[
+  {
+    "dataset_id": "d1",
+    "model_id": "svm",
+    "model_name": "Linear SVM",
+    "accuracy": 0.846791,
+    "precision": 0.75,
+    "recall": 0.77,
+    "macro_f1": 0.760167,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "final_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/MendeleyDataset.ipynb",
+    "source_cell_index": 101,
+    "source_execution_count": 63,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          1350,
+          168,
+          276
+        ],
+        [
+          137,
+          532,
+          134
+        ],
+        [
+          321,
+          222,
+          5071
+        ]
+      ],
+      "source_cell_index": 37,
+      "source_execution_count": 22
+    }
+  },
+  {
+    "dataset_id": "d1",
+    "model_id": "svm_no_class_weight",
+    "model_name": "Linear SVM (No Class Weight)",
+    "accuracy": 0.8496,
+    "precision": 0.78,
+    "recall": 0.73,
+    "macro_f1": 0.7487,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "earlier_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/MendeleyDataset.ipynb",
+    "source_cell_index": 60,
+    "source_execution_count": 37,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          1324,
+          79,
+          391
+        ],
+        [
+          179,
+          410,
+          214
+        ],
+        [
+          274,
+          98,
+          5242
+        ]
+      ],
+      "source_cell_index": 41,
+      "source_execution_count": 24
+    }
+  },
+  {
+    "dataset_id": "d1",
+    "model_id": "logistic_regression",
+    "model_name": "Logistic Regression",
+    "accuracy": 0.825356,
+    "precision": 0.72,
+    "recall": 0.8,
+    "macro_f1": 0.748334,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "final_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/MendeleyDataset.ipynb",
+    "source_cell_index": 101,
+    "source_execution_count": 63,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          1426,
+          199,
+          169
+        ],
+        [
+          130,
+          602,
+          71
+        ],
+        [
+          473,
+          392,
+          4749
+        ]
+      ],
+      "source_cell_index": 27,
+      "source_execution_count": 18
+    }
+  },
+  {
+    "dataset_id": "d1",
+    "model_id": "tuned_logistic_regression",
+    "model_name": "Logistic Regression (PRLR)",
+    "accuracy": 0.8218,
+    "precision": 0.72,
+    "recall": 0.8,
+    "macro_f1": 0.7454,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "earlier_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/MendeleyDataset.ipynb",
+    "source_cell_index": 60,
+    "source_execution_count": 37,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          1432,
+          206,
+          156
+        ],
+        [
+          130,
+          607,
+          66
+        ],
+        [
+          496,
+          409,
+          4709
+        ]
+      ],
+      "source_cell_index": 31,
+      "source_execution_count": 20
+    }
+  },
+  {
+    "dataset_id": "d1",
+    "model_id": "lstm",
+    "model_name": "LSTM",
+    "accuracy": 0.821824,
+    "precision": 0.71,
+    "recall": 0.78,
+    "macro_f1": 0.73894,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "final_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/MendeleyDataset.ipynb",
+    "source_cell_index": 101,
+    "source_execution_count": 63,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          1361,
+          238,
+          195
+        ],
+        [
+          120,
+          596,
+          87
+        ],
+        [
+          411,
+          412,
+          4791
+        ]
+      ],
+      "source_cell_index": 57,
+      "source_execution_count": 36
+    }
+  },
+  {
+    "dataset_id": "d1",
+    "model_id": "bilstm",
+    "model_name": "BiLSTM",
+    "accuracy": 0.817805,
+    "precision": 0.71,
+    "recall": 0.78,
+    "macro_f1": 0.737977,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "final_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/MendeleyDataset.ipynb",
+    "source_cell_index": 101,
+    "source_execution_count": 63,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          1416,
+          205,
+          173
+        ],
+        [
+          141,
+          582,
+          80
+        ],
+        [
+          513,
+          384,
+          4717
+        ]
+      ],
+      "source_cell_index": 52,
+      "source_execution_count": 33
+    }
+  },
+  {
+    "dataset_id": "d1",
+    "model_id": "logistic_regression_xlmr",
+    "model_name": "Logistic Regression + XLM-R",
+    "accuracy": 0.854951,
+    "precision": 0.75,
+    "recall": 0.83,
+    "macro_f1": 0.782631,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "final_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/MendeleyDataset.ipynb",
+    "source_cell_index": 101,
+    "source_execution_count": 63,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          1486,
+          180,
+          128
+        ],
+        [
+          115,
+          623,
+          65
+        ],
+        [
+          366,
+          337,
+          4911
+        ]
+      ],
+      "source_cell_index": 72,
+      "source_execution_count": 46
+    }
+  },
+  {
+    "dataset_id": "d1",
+    "model_id": "svm_xlmr",
+    "model_name": "Linear SVM + XLM-R",
+    "accuracy": 0.876264,
+    "precision": 0.79,
+    "recall": 0.81,
+    "macro_f1": 0.798553,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "final_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/MendeleyDataset.ipynb",
+    "source_cell_index": 101,
+    "source_execution_count": 63,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          1468,
+          133,
+          193
+        ],
+        [
+          130,
+          546,
+          127
+        ],
+        [
+          258,
+          175,
+          5181
+        ]
+      ],
+      "source_cell_index": 76,
+      "source_execution_count": 48
+    }
+  },
+  {
+    "dataset_id": "d1",
+    "model_id": "svm_xlmr_no_class_weight",
+    "model_name": "Linear SVM + XLM-R (No Class Weight)",
+    "accuracy": 0.881744,
+    "precision": 0.82,
+    "recall": 0.79,
+    "macro_f1": 0.800163,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "final_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/MendeleyDataset.ipynb",
+    "source_cell_index": 101,
+    "source_execution_count": 63,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          1442,
+          90,
+          262
+        ],
+        [
+          140,
+          487,
+          176
+        ],
+        [
+          211,
+          92,
+          5311
+        ]
+      ],
+      "source_cell_index": 80,
+      "source_execution_count": 50
+    }
+  },
+  {
+    "dataset_id": "d1",
+    "model_id": "lstm_xlmr",
+    "model_name": "LSTM + XLM-R",
+    "accuracy": 0.834734,
+    "precision": 0.73,
+    "recall": 0.79,
+    "macro_f1": 0.753749,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "final_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/MendeleyDataset.ipynb",
+    "source_cell_index": 101,
+    "source_execution_count": 63,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          1423,
+          219,
+          152
+        ],
+        [
+          138,
+          584,
+          81
+        ],
+        [
+          445,
+          322,
+          4847
+        ]
+      ],
+      "source_cell_index": 91,
+      "source_execution_count": 58
+    }
+  },
+  {
+    "dataset_id": "d1",
+    "model_id": "bilstm_xlmr",
+    "model_name": "BiLSTM + XLM-R",
+    "accuracy": 0.834125,
+    "precision": 0.73,
+    "recall": 0.8,
+    "macro_f1": 0.756486,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "final_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/MendeleyDataset.ipynb",
+    "source_cell_index": 101,
+    "source_execution_count": 63,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          1432,
+          195,
+          167
+        ],
+        [
+          130,
+          589,
+          84
+        ],
+        [
+          461,
+          325,
+          4828
+        ]
+      ],
+      "source_cell_index": 96,
+      "source_execution_count": 61
+    }
+  },
+  {
+    "dataset_id": "d2",
+    "model_id": "svm",
+    "model_name": "Linear SVM",
+    "accuracy": 0.9748,
+    "precision": 0.59,
+    "recall": 0.57,
+    "macro_f1": 0.5767,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "notebook_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/TokopediaDataset.ipynb",
+    "source_cell_index": 55,
+    "source_execution_count": 37,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          74,
+          31,
+          55
+        ],
+        [
+          26,
+          39,
+          95
+        ],
+        [
+          41,
+          83,
+          12665
+        ]
+      ],
+      "source_cell_index": 33,
+      "source_execution_count": 22
+    }
+  },
+  {
+    "dataset_id": "d2",
+    "model_id": "logistic_regression",
+    "model_name": "Logistic Regression",
+    "accuracy": 0.9462,
+    "precision": 0.48,
+    "recall": 0.66,
+    "macro_f1": 0.5322,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "notebook_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/TokopediaDataset.ipynb",
+    "source_cell_index": 55,
+    "source_execution_count": 37,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          94,
+          39,
+          27
+        ],
+        [
+          45,
+          72,
+          43
+        ],
+        [
+          171,
+          380,
+          12238
+        ]
+      ],
+      "source_cell_index": 25,
+      "source_execution_count": 18
+    }
+  },
+  {
+    "dataset_id": "d2",
+    "model_id": "tuned_logistic_regression",
+    "model_name": "Logistic Regression (PRLR)",
+    "accuracy": 0.9425,
+    "precision": 0.48,
+    "recall": 0.67,
+    "macro_f1": 0.5262,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "notebook_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/TokopediaDataset.ipynb",
+    "source_cell_index": 55,
+    "source_execution_count": 37,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          95,
+          39,
+          26
+        ],
+        [
+          45,
+          74,
+          41
+        ],
+        [
+          186,
+          417,
+          12186
+        ]
+      ],
+      "source_cell_index": 29,
+      "source_execution_count": 20
+    }
+  },
+  {
+    "dataset_id": "d2",
+    "model_id": "lstm",
+    "model_name": "LSTM",
+    "accuracy": 0.9509,
+    "precision": 0.5,
+    "recall": 0.59,
+    "macro_f1": 0.5217,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "notebook_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/TokopediaDataset.ipynb",
+    "source_cell_index": 55,
+    "source_execution_count": 37,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          65,
+          47,
+          48
+        ],
+        [
+          26,
+          64,
+          70
+        ],
+        [
+          85,
+          367,
+          12337
+        ]
+      ],
+      "source_cell_index": 52,
+      "source_execution_count": 36
+    }
+  },
+  {
+    "dataset_id": "d2",
+    "model_id": "svm_no_class_weight",
+    "model_name": "Linear SVM (No Class Weight)",
+    "accuracy": 0.9785,
+    "precision": 0.65,
+    "recall": 0.47,
+    "macro_f1": 0.5208,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "notebook_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/TokopediaDataset.ipynb",
+    "source_cell_index": 55,
+    "source_execution_count": 37,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          52,
+          14,
+          94
+        ],
+        [
+          17,
+          15,
+          128
+        ],
+        [
+          17,
+          12,
+          12760
+        ]
+      ],
+      "source_cell_index": 37,
+      "source_execution_count": 24
+    }
+  },
+  {
+    "dataset_id": "d2",
+    "model_id": "bilstm",
+    "model_name": "BiLSTM",
+    "accuracy": 0.9424,
+    "precision": 0.47,
+    "recall": 0.62,
+    "macro_f1": 0.5127,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "notebook_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/TokopediaDataset.ipynb",
+    "source_cell_index": 55,
+    "source_execution_count": 37,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          87,
+          32,
+          41
+        ],
+        [
+          44,
+          58,
+          58
+        ],
+        [
+          150,
+          430,
+          12209
+        ]
+      ],
+      "source_cell_index": 47,
+      "source_execution_count": 33
+    }
+  },
+  {
+    "dataset_id": "d3",
+    "model_id": "svm",
+    "model_name": "Linear SVM",
+    "accuracy": 0.9724,
+    "precision": 0.97,
+    "recall": 0.97,
+    "macro_f1": 0.9701,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "notebook_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/HuggingFaceDataset.ipynb",
+    "source_cell_index": 50,
+    "source_execution_count": 33,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          628,
+          1,
+          14
+        ],
+        [
+          2,
+          265,
+          9
+        ],
+        [
+          7,
+          10,
+          624
+        ]
+      ],
+      "source_cell_index": 31,
+      "source_execution_count": 20
+    }
+  },
+  {
+    "dataset_id": "d3",
+    "model_id": "bilstm",
+    "model_name": "BiLSTM",
+    "accuracy": 0.9558,
+    "precision": 0.95,
+    "recall": 0.95,
+    "macro_f1": 0.9517,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "notebook_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/HuggingFaceDataset.ipynb",
+    "source_cell_index": 50,
+    "source_execution_count": 33,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          618,
+          5,
+          20
+        ],
+        [
+          5,
+          257,
+          14
+        ],
+        [
+          13,
+          12,
+          616
+        ]
+      ],
+      "source_cell_index": 42,
+      "source_execution_count": 29
+    }
+  },
+  {
+    "dataset_id": "d3",
+    "model_id": "logistic_regression",
+    "model_name": "Logistic Regression",
+    "accuracy": 0.9538,
+    "precision": 0.96,
+    "recall": 0.94,
+    "macro_f1": 0.9501,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "notebook_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/HuggingFaceDataset.ipynb",
+    "source_cell_index": 50,
+    "source_execution_count": 33,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          616,
+          2,
+          25
+        ],
+        [
+          9,
+          249,
+          18
+        ],
+        [
+          12,
+          6,
+          623
+        ]
+      ],
+      "source_cell_index": 23,
+      "source_execution_count": 16
+    }
+  },
+  {
+    "dataset_id": "d3",
+    "model_id": "tuned_logistic_regression",
+    "model_name": "Logistic Regression (PRLR)",
+    "accuracy": 0.9474,
+    "precision": 0.95,
+    "recall": 0.94,
+    "macro_f1": 0.9429,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "notebook_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/HuggingFaceDataset.ipynb",
+    "source_cell_index": 50,
+    "source_execution_count": 33,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          613,
+          2,
+          28
+        ],
+        [
+          11,
+          244,
+          21
+        ],
+        [
+          14,
+          6,
+          621
+        ]
+      ],
+      "source_cell_index": 27,
+      "source_execution_count": 18
+    }
+  },
+  {
+    "dataset_id": "d3",
+    "model_id": "lstm",
+    "model_name": "LSTM",
+    "accuracy": 0.9474,
+    "precision": 0.95,
+    "recall": 0.94,
+    "macro_f1": 0.941,
+    "metric_scope": "overall_sentiment_classification",
+    "experiment_stage": "notebook_comparison",
+    "source_notebook": "Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/HuggingFaceDataset.ipynb",
+    "source_cell_index": 50,
+    "source_execution_count": 33,
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          620,
+          2,
+          21
+        ],
+        [
+          16,
+          246,
+          14
+        ],
+        [
+          15,
+          14,
+          612
+        ]
+      ],
+      "source_cell_index": 47,
+      "source_execution_count": 32
+    }
+  }
+]
