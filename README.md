@@ -167,8 +167,8 @@ py scripts/run_batch.py --dataset d3 --method lexicon_baseline
 
 Sesuai aturan pada `.gitignore` untuk menghindari file/arsip berukuran besar dan file lokal:
 
-- `model.safetensors` (~1,06 GB) — bobot encoder XLM-RoBERTa (diperlukan secara lokal jika ingin memuat varian model XLM-R pada D1; model tradisional & `.keras` tetap tersedia di repository).
-- `absa/backend/data/processed/` (~62 MB) — hasil pemrosesan batch (dapat dibuat ulang dengan perintah di atas).
+- `model.safetensors` (~1,06 GB) - bobot encoder XLM-RoBERTa (diperlukan secara lokal jika ingin memuat varian model XLM-R pada D1; model tradisional & `.keras` tetap tersedia di repository).
+- `absa/backend/data/processed/` (~62 MB) - hasil pemrosesan batch (dapat dibuat ulang dengan perintah di atas).
 - `*.zip` (termasuk `model.zip` dan `code.zip`).
 - `.venv/`, `node_modules/`, `dist/`, `Paper/`, dan `Penulisan/`.
 
@@ -176,6 +176,6 @@ Sesuai aturan pada `.gitignore` untuk menghindari file/arsip berukuran besar dan
 
 ## Dokumentasi Tambahan
 
-- [absa/SENTIMIND_DASHBOARD_DOCUMENTATION.md](./absa/SENTIMIND_DASHBOARD_DOCUMENTATION.md) — dokumentasi implementasi detail dashboard Sentimind
-- [absa/backend/README.md](./absa/backend/README.md) — panduan backend FastAPI dan validasi model
-- [Skripsi_Code/Eksekusi/README.md](./Skripsi_Code/Eksekusi/README.md) — dokumentasi teknis riset dan audit dataset
+- [absa/SENTIMIND_DASHBOARD_DOCUMENTATION.md](./absa/SENTIMIND_DASHBOARD_DOCUMENTATION.md) - dokumentasi implementasi detail dashboard Sentimind
+- [absa/backend/README.md](./absa/backend/README.md) - panduan backend FastAPI dan validasi model
+- [Skripsi_Code/Eksekusi/README.md](./Skripsi_Code/Eksekusi/README.md) - dokumentasi teknis riset dan audit dataset
