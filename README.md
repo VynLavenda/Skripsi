@@ -39,7 +39,7 @@ Aplikasi web **Sentimind** dibangun dengan **React + TypeScript + Vite** (fronte
 Struktur folder dipertahankan sesuai konfigurasi path relatif pada `absa/backend/app/core/config.py` dan `.env.example` agar backend dapat langsung membaca dataset serta model tanpa menyalin file.
 
 ```text
-thesis/
+Thesis/
 ├── README.md                                   # Dokumentasi utama repository (file ini)
 ├── .gitignore                                  # Filter file > 50 MB, venv, node_modules, dsb.
 ├── absa/                                       # Aplikasi web Sentimind (frontend + backend)
@@ -88,8 +88,8 @@ thesis/
 ### 1. Clone Repository
 
 ```powershell
-git clone https://github.com/VynLavenda/thesis.git
-cd thesis
+git clone https://github.com/VynLavenda/Thesis.git
+cd Thesis
 ```
 
 ### 2. Jalankan Backend (Terminal 1)
