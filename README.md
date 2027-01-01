@@ -24,11 +24,11 @@ Repository ini berisi kode eksperimen, dataset mentah, artefak model, dan aplika
 
 Aplikasi web **Sentimind** dibangun dengan **React + TypeScript + Vite** (frontend) dan **Python + FastAPI** (backend), dengan menu utama:
 
-1. **Research Dashboard** — ringkasan skenario eksperimen (A, B, dan C), lima aspek penelitian, dan akses cepat ke Analyzer.
-2. **Dataset** — karakteristik dataset D1/D2/D3, distribusi label sentimen, hasil eksperimen, dan Word Cloud.
-3. **Model Comparison** — perbandingan performa model (Accuracy & Macro F1-score) per dataset.
-4. **Aspect Improvement Analysis** — analisis distribusi dan *co-occurrence* lima aspek ulasan.
-5. **Analyzer** — pengujian langsung kalimat ulasan baru untuk melihat prediksi sentimen keseluruhan serta per aspek melalui backend API.
+1. **Research Dashboard** : ringkasan skenario eksperimen (A, B, dan C), lima aspek penelitian, dan akses cepat ke Analyzer.
+2. **Dataset** : karakteristik dataset D1/D2/D3, distribusi label sentimen, hasil eksperimen, dan Word Cloud.
+3. **Model Comparison** : perbandingan performa model (Accuracy & Macro F1-score) per dataset.
+4. **Aspect Improvement Analysis** : analisis distribusi dan *co-occurrence* lima aspek ulasan.
+5. **Analyzer** : pengujian langsung kalimat ulasan baru untuk melihat prediksi sentimen keseluruhan serta per aspek melalui backend API.
 
 > Catatan: Sentimen aspek pada pemrosesan *batch* maupun Analyzer menggunakan ekstraksi aspek berbasis aturan/leksikon serta inferensi operasional; evaluasi ABSA berbasis *gold standard* anotasi manusia dijelaskan pada [absa/SENTIMIND_DASHBOARD_DOCUMENTATION.md](./absa/SENTIMIND_DASHBOARD_DOCUMENTATION.md).
 
