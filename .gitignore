@@ -80,10 +80,6 @@ Penulisan
 Paper
 *.zip
 
-# Large model files and folders (>50 MB)
+# Large files and data folders (>50 MB)
 *.safetensors
-/Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/model/d1/xlmr/
-/Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/model/d1/deep_learning/
-/Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/model/d2/deep_learning/
-/Skripsi_Code/Eksekusi/Code/uji coba dataset/dataset/model/d3/deep_learning/
 /absa/backend/data/processed/
