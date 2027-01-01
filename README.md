@@ -1,4 +1,4 @@
-# Sentimind — Analisis Sentimen & Aspect-Based Sentiment Analysis (Skripsi)
+# Sentimind - Analisis Sentimen & Aspect-Based Sentiment Analysis (Thesis)
 
 Repository ini berisi kode eksperimen, dataset mentah, artefak model, dan aplikasi web dashboard **Sentimind** untuk penelitian skripsi analisis sentimen ulasan e-commerce berbahasa Indonesia serta *Aspect-Based Sentiment Analysis* (ABSA) pada lima aspek utama: **`produk`**, **`harga`**, **`pengiriman`**, **`seller`**, dan **`kemasan`**.
 
