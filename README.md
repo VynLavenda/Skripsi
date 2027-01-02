@@ -163,17 +163,6 @@ py scripts/run_batch.py --dataset d3 --method lexicon_baseline
 
 ---
 
-## Catatan File yang Tidak Disertakan di GitHub
-
-Sesuai aturan pada `.gitignore` untuk menghindari file/arsip berukuran besar dan file lokal:
-
-- `model.safetensors` (~1,06 GB) - bobot encoder XLM-RoBERTa (diperlukan secara lokal jika ingin memuat varian model XLM-R pada D1; model tradisional & `.keras` tetap tersedia di repository).
-- `absa/backend/data/processed/` (~62 MB) - hasil pemrosesan batch (dapat dibuat ulang dengan perintah di atas).
-- `*.zip` (termasuk `model.zip` dan `code.zip`).
-- `.venv/`, `node_modules/`, `dist/`, `Paper/`, dan `Penulisan/`.
-
----
-
 ## Dokumentasi Tambahan
 
 - [absa/SENTIMIND_DASHBOARD_DOCUMENTATION.md](./absa/SENTIMIND_DASHBOARD_DOCUMENTATION.md) - dokumentasi implementasi detail dashboard Sentimind
